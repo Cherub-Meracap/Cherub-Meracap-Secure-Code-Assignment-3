@@ -1,0 +1,1 @@
+AppScan Codesweep was able to detect vulnerabilities in my typescript file whereas CodeQl and bandit where not able to detect those vulnerabilities. Codesweep report is similar to the CodeQl one as it gives me a fix recommendation, examples and references. 

@@ -60,7 +60,7 @@ public class VulnerableApp {
             System.out.println("Data saved to database.");
 
         } catch (SQLException e) {
-            System.out.println("Database error: " + e.getMessage());
+            System.out.println("Database error: " + e.getMessage()); 
         }
     }
 
